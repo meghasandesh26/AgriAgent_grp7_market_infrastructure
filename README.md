@@ -1,0 +1,2 @@
+# AgriAgent_grp7_market_infrastructure
+marketPrice_Pricetrends_profit_Electricity_and_subsidies_schemes
